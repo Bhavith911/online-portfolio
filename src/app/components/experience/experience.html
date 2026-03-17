@@ -1,0 +1,21 @@
+<section id="experience" class="experience section-padding">
+  <div class="container">
+    <h2 class="section-title">Where I've Worked</h2>
+    
+    <div class="timeline">
+      @for (job of jobs; track job.id) {
+        <div class="timeline-item glass-panel">
+          <div class="timeline-date">{{ job.date }}</div>
+          <div class="timeline-content">
+            <h3 class="role">{{ job.title }} <span class="company">@ {{ job.company }}</span></h3>
+            <ul class="job-duties">
+              @for (duty of job.duties; track duty) {
+                <li>{{ duty }}</li>
+              }
+            </ul>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

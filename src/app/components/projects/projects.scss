@@ -1,0 +1,126 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+
+    .project-image {
+      .abstract-bg {
+        transform: scale(1.05);
+      }
+      .image-overlay {
+        background-color: transparent;
+      }
+    }
+  }
+}
+
+.project-image {
+  height: 200px;
+  position: relative;
+  overflow: hidden;
+
+  .abstract-bg {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+    border-bottom: 2px solid var(--primary-color);
+  }
+
+  .image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(31, 40, 51, 0.6);
+    mix-blend-mode: multiply;
+    transition: background-color 0.3s ease;
+    z-index: 2;
+  }
+}
+
+.project-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem 1.75rem;
+}
+
+.project-top {
+  .project-overline {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    display: block;
+    font-family: var(--font-main);
+    letter-spacing: 1px;
+  }
+
+  .project-title {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    font-weight: 800;
+  }
+
+  .project-description {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.project-bottom {
+  margin-top: auto;
+}
+
+.project-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+
+  li {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    font-family: var(--font-main);
+  }
+}
+
+.project-links {
+  display: flex;
+  gap: 1.25rem;
+
+  .icon-link {
+    color: var(--text-primary);
+    transition: color 0.3s ease;
+    
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    &:hover {
+      color: var(--primary-color);
+    }
+  }
+}

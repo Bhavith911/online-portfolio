@@ -1,0 +1,29 @@
+<section id="about" class="about section-padding">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <div class="about-text glass-panel">
+        <p>
+          Hello! My name is Bhavith. I am open to both Frontend-Centric and Full-Stack Engineering roles, bringing a blend of architectural thinking, hands-on development expertise, and enterprise application experience.
+        </p>
+        <p>
+          Throughout my 4.5+ years of experience, I've had the privilege of working at EPAM Systems and Melento, delivering enterprise-scale, high-performance web applications. My expertise lies in Angular, React, JavaScript (ES6+), and TypeScript, with strong capabilities in Frontend Architecture and Micro-Frontends.
+        </p>
+        <p>
+          I have hands-on experience in developing real-time, data-intensive applications, driving performance optimization, and utilizing AI-assisted tools like GitHub Copilot to enhance development efficiency and code quality. Currently based in Whitefield, Bangalore.
+        </p>
+      </div>
+      <div class="skills-section">
+        <h3>Recent Technologies I've Used</h3>
+        <ul class="skills-grid">
+          @for (skill of skills; track skill) {
+            <li class="skill-item">
+              <span class="skill-icon">▹</span>
+              {{ skill }}
+            </li>
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
